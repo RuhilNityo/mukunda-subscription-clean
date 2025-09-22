@@ -1,0 +1,4 @@
+root: C:\xampp\htdocs\mukunda-live\wp-content\plugins\mukunda-subscription 
+path: C:\Program Files\nodejs 
+arch: 64 
+proxy: none
